@@ -61,7 +61,7 @@ struct Expr *mk_expr2() {
     // TODO: Your code goes here
 }
 
-/* This function should create the expr ((1 / 3) - (4 / (2 + 3)))
+/* This function should create the expr ((1 / 2) - (4 / (2 + 3)))
  * using the above constructors.
  */
 struct Expr *mk_expr3() {
