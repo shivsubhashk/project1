@@ -47,14 +47,14 @@ struct Expr *mk_float(float f) {
     return ret;
 }
 
-/* This function should create the expr (1 + (3 * 5))
+/* This function should create the expr (3 + (2 * 5))
  * using the above constructors.
  */
 struct Expr *mk_expr1() {
     // TODO: Your code goes here
 }
 
-/* This function should create the expr ((1 / 2) + (7 / 8))
+/* This function should create the expr ((1 / 2) + (3 / 8))
  * using the above constructors.
  */
 struct Expr *mk_expr2() {
