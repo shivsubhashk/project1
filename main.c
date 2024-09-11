@@ -5,7 +5,7 @@ int main() {
     struct Expr *e1 = mk_expr1();
 
     // After finishing part 1, the following should output:
-    // "Expr 1: (1.000000 + (3.000000 * 5.000000))"
+    // "Expr 1: (3.000000 + (2.000000 * 5.000000))"
     printf("Expr 1: ");
     print_expr(e1);
 
@@ -19,7 +19,7 @@ int main() {
     struct Expr *e2 = mk_expr2();
 
     // After finishing part 1, the following should output:
-    // "Expr 2: ((1.000000 / 2.000000) + (7.000000 / 8.000000))"
+    // "Expr 2: ((1.000000 / 2.000000) + (3.000000 / 8.000000))"
     printf("Expr 2: ");
     print_expr(e2);
 
